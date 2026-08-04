@@ -37,8 +37,8 @@ This repository shows the plugin's **architecture**: JUCE plugin wrapper,
 MIDI/voice handling, custom UI, parameter handling, state save/load. The
 exact synthesis calibration used in the shipped/tested build (pitch-drop
 curve, decay envelope, drive/filter curves) is simplified in
-`Source/YanoProcessor.cpp` here -- that tuning is the actual product, not
-open source at this stage.
+`Source/YanoProcessor.cpp` here -- the tuned values only live in the
+shipped build, since that calibration is the actual product right now.
 
 The synthesis design was researched against production references (genre
 sound-design tutorials, forum threads) rather than guessed -- see the
@@ -106,8 +106,8 @@ CMakeLists.txt
 
 **This repository's source code:** MIT — see [LICENSE](LICENSE). Covers
 the architecture shown here (JUCE plugin wrapper, UI, build setup). As
-noted above, the synthesis calibration used in the actual product is not
-included in this source.
+above, the synthesis calibration in the shipped plugin isn't included
+here.
 
 **The compiled plugin (downloads / releases):** free to use during the
 beta period, not free to redistribute or resell. See the `TERMS.txt`
